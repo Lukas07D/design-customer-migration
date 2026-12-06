@@ -1,0 +1,9 @@
+Kundennummer;Firma;Strasse;PLZ;Ort;Land;UStIdNr;EMail
+10001;Bäckerei Huber GmbH;Hauptstraße 12;80331;München;DE;DE123456789;info@baeckerei-huber.de
+10002;Alpen Logistik AG;Bahnhofstrasse 5;8001;Zürich;CH;CHE-123.456.789;kontakt@alpenlogistik.ch
+10003;Wiener Möbel KG;Mariahilfer Straße 88;1070;Wien;AT;ATU12345678;office@wienermoebel.at
+10004;Schmidt & Söhne;Lindenweg 3;1234;Berlin;DE;DE987654321;schmidt@soehne.de
+10005;;Industriestr. 7;70173;Stuttgart;DE;;einkauf@example.de
+10006;Müller Technik GmbH;Am Markt 1;50667;Köln;DE;DE11122233;mueller-technik.de
+10007;Bergbahn Service GmbH;Talweg 9;6020;Innsbruck;AT;ATU87654321;service@bergbahn.at
+10002;Alpen Logistik AG;Bahnhofstrasse 5;8001;Zürich;CH;CHE-123.456.789;kontakt@alpenlogistik.ch
